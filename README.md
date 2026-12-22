@@ -25,15 +25,15 @@
 
 ### [knov](https://github.com/Marstronix218/knov)
 
-**LOCAL-FIRST DESKTOP SOFTWARE · TECHNICAL ALPHA**
+**LOCAL-FIRST AI INFRASTRUCTURE · SOURCE BETA**
 
 <a href="https://github.com/Marstronix218/knov">
-  <img src="https://raw.githubusercontent.com/Marstronix218/knov/main/docs/screenshots/home.jpg" alt="knov showing revenue findings with their source evidence and recommended next steps" width="100%">
+  <img src="https://raw.githubusercontent.com/Marstronix218/knov/main/docs/screenshots/now.png" alt="Knov's Now view showing the current work thread, a suggested next step, and recent resources" width="100%">
 </a>
 
-A macOS app that connects contracts, email, Slack, and work activity to surface unbilled work, missing invoices, and overdue commitments. A Rust core applies deterministic rules to source evidence; optional AI helps with context and clarification. Local storage, scoped connectors, and Keychain-held credentials keep privacy part of the architecture.
+A personal context layer for Apple Silicon Macs. Knov records your computer activity locally and shares only the context you approve with AI agents over MCP: Claude Desktop, Claude Code, Cursor, and Codex. Each agent gets its own token and scoped, time-boxed access, which you can revoke and audit. A bundled llama.cpp model builds your profile and answers questions on-device, so activity and inference never leave your Mac.
 
-`Rust` `Tauri` `React` `TypeScript` `SQLite`
+`Rust` `Tauri` `React` `TypeScript` `SQLite` `MCP` `llama.cpp`
 
 [Source code →](https://github.com/Marstronix218/knov) · [Case study →](https://noriakikishida.com/#case-study)
 
@@ -125,7 +125,7 @@ I've worked with teams across Japan, South Korea, and Taiwan, taking projects fr
 | :--- | :--- |
 | Languages | Python, TypeScript, JavaScript, Rust, SQL |
 | Products & interfaces | React, Next.js, Tauri, FastAPI, Flask, Node.js |
-| AI & automation | OpenAI, Anthropic, PyTorch, MCP, n8n |
+| AI & automation | OpenAI, Anthropic, PyTorch, MCP, llama.cpp, n8n |
 | Systems & infrastructure | AWS, Docker, Linux, PostgreSQL, Supabase, GitHub Actions |
 
 <br>
