@@ -23,19 +23,19 @@
 
 ## 01 / Selected Work
 
-### [knov](https://github.com/Marstronix218/knov)
+### [Memoprism](https://github.com/Marstronix218/Memoprism)
 
 **LOCAL-FIRST AI INFRASTRUCTURE · SOURCE BETA**
 
-<a href="https://github.com/Marstronix218/knov">
-  <img src="https://raw.githubusercontent.com/Marstronix218/knov/main/docs/screenshots/now.png" alt="Knov's Now view showing the current work thread, a suggested next step, and recent resources" width="100%">
+<a href="https://github.com/Marstronix218/Memoprism">
+  <img src="https://raw.githubusercontent.com/Marstronix218/Memoprism/main/docs/screenshots/now.png" alt="Memoprism's Now view showing the current project, recent decisions, and open questions" width="100%">
 </a>
 
-A personal context layer for Apple Silicon Macs. Knov records your computer activity locally and shares only the context you approve with AI agents over MCP: Claude Desktop, Claude Code, Cursor, and Codex. Each agent gets its own token and scoped, time-boxed access, which you can revoke and audit. A bundled llama.cpp model builds your profile and answers questions on-device, so activity and inference never leave your Mac.
+A personal context layer for Apple Silicon Macs. Memoprism records your computer activity locally and shares only the context you approve with AI agents over MCP: Claude Desktop, Claude Code, Cursor, and Codex. Each agent gets its own token and scoped, time-boxed access, which you can revoke and audit. A bundled llama.cpp model builds your profile and answers questions on-device, so activity and inference never leave your Mac.
 
 `Rust` `Tauri` `React` `TypeScript` `SQLite` `MCP` `llama.cpp`
 
-[Source code →](https://github.com/Marstronix218/knov) · [Case study →](https://noriakikishida.com/#case-study)
+[Source code →](https://github.com/Marstronix218/Memoprism) · [Case study →](https://noriakikishida.com/#case-study)
 
 <br>
 
